@@ -1,0 +1,8 @@
+flowchart LR
+  A[Seeded member histories] --> B[Member-level holdout split]
+  B --> C[Cox proportional hazards]
+  A --> D[Kaplan-Meier cohort context]
+  C --> E[Horizon-specific survival and concordance]
+  E --> F[Risk/value priority queue]
+  D --> G[Interactive retention review and downloads]
+  F --> G
