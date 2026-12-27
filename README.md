@@ -25,6 +25,12 @@ Python 3.11–3.13, Streamlit, pandas, NumPy, lifelines, scikit-learn, and Plotl
 
 ![Application screenshot](assets/screenshots/application.png)
 
+*Overview: synthetic member-retention controls, key metrics, and churn-risk analysis.*
+
+![Survival analysis](assets/screenshots/02_analytical_workflow.png)
+
+*Survival analysis: compares synthetic member-retention patterns across time.*
+
 ## Repository structure
 
 `app.py` contains the Streamlit interface; `src/model.py` contains synthetic generation and survival evaluation; `tests/` contains focused tests; `docs/` holds the data dictionary, technical documentation, model card, and user guide; `assets/` contains architecture and screenshots.
